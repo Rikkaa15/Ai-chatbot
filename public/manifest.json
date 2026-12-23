@@ -1,7 +1,7 @@
 {
     "name": "Think AI",
     "short_name": "ThinkAI",
-    "description": "AI Chatbot by Abhayraj Rathi",
+    "description": "AI chatbot",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#ffffff",
